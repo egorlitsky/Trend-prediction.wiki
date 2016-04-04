@@ -80,7 +80,9 @@ You need to make a json file diskstat_sda1_io_time_report.json under /usr/share/
    "title" : "Diskstat SDA1 IO time",
    "vertical_label" : "ms",
    "series" : [
-      { "metric": "diskstat_sda1_io_time", "color": "33cc33", "label": "Elapsed time", "line_width": "2", "type": "stack" }
+      { 
+         "metric": "diskstat_sda1_io_time", "color": "33cc33", "label": "Elapsed time", "line_width": "2", "type": "stack" 
+      }
    ]
 }
 ```
